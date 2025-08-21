@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta
+      name="description"
+      content="Portfolio"
+    />
+    <meta
+      name="keywords"
+      content="portfolio, HTML, CSS, terminal terminal-portfolio"
+    />
+    <meta name="author" content="Maksym Tkachenko" />
+    <link href="styles.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://kit.fontawesome.com" crossorigin />
+    <script
+      src="https://kit.fontawesome.com/39565093f3.js"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script
+      src="https://code.jquery.com/jquery-3.6.1.js"
+      integrity="sha256-3zlB5s2uwoUzrXK3BT7AX3FyvojsraNFxCc2vC/7pNI="
+      crossorigin="anonymous"
+    ></script>
+    <title>PORTFOLIO</title>
+  </head>
+  <body>
+    <div class="terminal-window" role="main">
+      <header role="banner" aria-label="Site Header">
+
+
+        <div class="centered" aria-hidden="true">
+          <span>CMD</span>
+        </div>
+
+        <a
+          href="#"
+          onclick="close_window(); return false;"
+          aria-label="Close Window"
+        >
+          <i
+            class="fa-solid fa-circle-xmark header-icon close-icon"
+            aria-hidden="true"
+          ></i>
+        </a>
+      </header>
+
+      <hr aria-hidden="true" />
+
+      <div id="contentscroll">
+        <section id="terminal" aria-label="Terminal Emulator">
+
+          <a id="before"></a>
+
+          <div
+            id="command"
+            onclick="document.getElementById('texter').focus();"
+          >
+            <label for="texter" class="sr-only">Command Input</label>
+            <input
+              type="text"
+              id="texter"
+              class="texter"
+              aria-label="Command line input"
+              autocomplete="off"
+              autocorrect="off"
+              autocapitalize="off"
+              spellcheck="false"
+              inputmode="text"
+              onkeyup="updateTerminalText(this, event)"
+              onkeydown="updateTerminalText(this, event); moveCursor(this.value.length, event)"
+              onkeypress="updateTerminalText(this, event);"
+            />
+            <div id="liner">
+              <span id="typer" aria-live="polite"></span
+              ><b class="cursor" id="cursor" aria-hidden="true">█</b>
+              <div class="list" aria-hidden="true"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <script src="js/caret.js" defer></script>
+      <script src="js/commands.js" defer></script>
+      <script src="js/launch-rocket.js" defer></script>
+      <script src="js/utils-ui.js" defer></script>
+      <script src="js/projects.js" defer></script>
+      <script src="js/education.js" defer></script>
+      <script src="js/experience.js" defer></script>
+      <script src="js/certifications.js" defer></script>
+      <script src="js/help.js" defer></script>
+      <script src="js/start.js" defer></script>
+      <script src="js/skills.js" defer></script>
+      <script src="js/main.js" defer></script>
+      <script src="js/oneko.js"></script>
+    </div>
+  </body>
+</html>
